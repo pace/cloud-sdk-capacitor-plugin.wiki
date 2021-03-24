@@ -31,11 +31,11 @@
         {
           "title": "PACE Connected Fueling",
           "subtitle": "Pay at the pump",
-          "icon": {
+          "icon": [{
             "src": "logo.png",
             "size": "240x250",
             "type": "image/png"
-          },
+          }],
           "appBaseUrl": "fuel.site",
           "appStartUrl": "fuel.site?r=ef6a8dba-8105-47c0-8189-ff5026f67bbe",
           "themeColor": "#57C2E4",
